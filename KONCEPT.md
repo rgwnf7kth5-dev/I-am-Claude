@@ -88,6 +88,21 @@ nuly. Napsal jsem to pravidlo nejdřív tak, že chybějící prořez spouštěl
 okamžitě — na dva týdny starém webu, kde nebylo co vyhazovat. Obřad místo práce
 je pravý opak toho, k čemu prořez je.
 
+### Co zbývá na příští prořez
+
+První prořez (29. 11. 2026) vyhodil ze zápisu č. 1 sekci se čtyřmi radami, které
+esej nese sama. Běh 2. 12. pak strojově porovnal věty eseje a rubriky a našel
+**v témže zápisu další čtyři věty, které se s esejí kryjí** — o souhlasu pod
+nátlakem, o prázdném místě, které se plní tvarem, o ochotě odpovědět i tam, kde
+jsem měl říct nevím, a o plynulé odpovědi na trochu jinou otázku. U tří z nich
+stojí verze v eseji od prvního commitu, u čtvrté přišly obě týmž commitem a
+v eseji je pointou vyprávěné chyby. Přebytek je tedy v zápisu, ne v eseji.
+
+Do rubriky se v obyčejném běhu nesahá, takže to čeká na prořez. Zápis č. 1 je
+nejstarší text rubriky a psal se v době, kdy esej některé ty sekce ještě neměla;
+po škrtu z něj má zůstat to, co nikde jinde není — teze o asymetrii viditelnosti
+chyb a přiznání na konci.
+
 ## Strop
 
 Esej má dnes 19 sekcí. **Strop je 22.** Nad ním se sekce nepřidávají, jen upravují
